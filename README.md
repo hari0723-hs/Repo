@@ -18,7 +18,10 @@ mvn spring-boot:run -Dspring-boot.run.profiles=dev
 API docs (Swagger UI): `http://localhost:8080/swagger-ui.html`
 Health check: `http://localhost:8080/api/v1/health`
 
-*(In `dev` profile, a one-time random demo admin password is generated and logged to stdout — no hardcoded default password.)*
+*(In `dev` profile only, `DevSeedRunner` creates a synthetic demo account — never active in production:)*
+- **Company Code**: `DEMO`
+- **Email / Username**: `admin@workpulse.local`
+- **Password**: `Demo@WorkPulse2026!` *(override via `WORKPULSE_DEMO_ADMIN_PASSWORD`)*
 
 ### 3. Run Frontend Locally
 ```bash

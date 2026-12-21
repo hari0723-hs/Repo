@@ -22,4 +22,4 @@ workpulse:
     demo: true
     demo-company-code: DEMO
     demo-admin-email: admin@workpulse.local
-    demo-admin-password: ""
+    demo-admin-password: ${WORKPULSE_DEMO_ADMIN_PASSWORD:Demo@WorkPulse2026!}

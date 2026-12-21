@@ -85,6 +85,9 @@ public class DevSeedRunner implements CommandLineRunner {
             devPass = Base64.getUrlEncoder().withoutPadding().encodeToString(buf);
             log.info("DEV SEED generated one-time admin login -> Company: {}, Email: {}, Password: {}",
                     companyCode, adminEmail, devPass);
+        } else {
+            log.info("DEV SEED created dev-only admin login -> Company: {}, Email: {} (override via WORKPULSE_DEMO_ADMIN_PASSWORD)",
+                    companyCode, adminEmail);
         }
 
         Tenant t = new Tenant();
