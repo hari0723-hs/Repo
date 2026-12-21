@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:workpulse_dev;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+  flyway:
+    enabled: false
+
+workpulse:
+  security:
+    jwt-secret: dev-only-change-in-production-workpulse-secret-key-2026-min-64-bytes-long!
+    jwt-expiration-minutes: 480
+    cors-allowed-origins: http://localhost:3000
+  seed:
+    demo: true
+    demo-company-code: DEMO
+    demo-admin-email: admin@workpulse.local
+    demo-admin-password: ""

@@ -1,0 +1,27 @@
+# Compiled output
+backend/target/
+*.class
+*.jar
+*.war
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+mobile/node_modules/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+
+# Local storage & logs
+storage/
+logs/
+*.log
+.DS_Store
+Thumbs.db

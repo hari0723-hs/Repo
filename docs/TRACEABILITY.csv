@@ -1,0 +1,32 @@
+id,section,parent_menu,screen_or_feature,url_or_api,role,table_name,backend_file,ui_file,test_ref,status
+REQ-01-01,01,System,Original configurable branding (WorkPulse),/api/v1/health,ALL,tenants,AuthController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-01-02,01,Docs,Master requirements preserved unchanged,docs/MASTER_REQUIREMENTS.txt,ALL,N/A,N/A,N/A,Manual,verified
+REQ-03-01,03,Header,Synchronized scope bar + FY/Year/Month/Search/Lang/Theme/Density,/,ALL,user_accounts,AuthController.java,frontend/src/app/page.tsx,UI Build,implemented untested
+REQ-03-02,03,Nav,Primary nav: Dashboard>Customer>Onboarding>Employees>Contracts>Attendance>Invoices>Payroll,/,ALL,N/A,N/A,frontend/src/app/page.tsx,UI Build,implemented untested
+REQ-04-01,04,Auth,Tenant registration & JWT login (no default password),/api/v1/auth/login,ALL,user_accounts,AuthController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-04-02,04,Security,Cross-tenant isolation & PostgreSQL RLS policies,V2__rls_policies.sql,ALL,ALL,JwtAuthFilter.java,N/A,WorkPulseIntegrationTest,verified
+REQ-04-03,04,Audit,Tamper-evident SHA-256 hash-chained audit log,/api/v1/audit-logs,ADMIN,audit_logs,AuditService.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-04-04,04,Security,PII masking for PAN / Aadhaar / Bank account,/api/v1/employees,ALL,employees,MaskingUtils.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-05-01,05,Dashboard,Drill-through KPIs (employees, missing UAN, CTC, margin, outstanding),/api/v1/dashboard,ALL,MULTIPLE,OperationsController.java,frontend/src/app/page.tsx,UI Build,implemented untested
+REQ-06-01,06,Agency,Agency Profile, Zones, Branches, Banks, Attributes, Number Series,/api/v1/agency/*,ADMIN,companies/zones/branches,AgencyController.java,frontend/src/app/page.tsx,Manual,implemented untested
+REQ-07-01,07,Customer,Organizations, Clients, Geofence sites, Client visits,/api/v1/customer/*,HR/SALES,organizations/clients,CustomerController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-08-01,08,Contracts,Client contracts, resources, versioned revisions preserving snapshots,/api/v1/contracts/*,OPS,client_contracts,ContractController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-09-01,09,Onboarding,Candidates & idempotent conversion to employee,/api/v1/onboarding/candidates,HR,candidates,EmployeeController.java,frontend/src/app/page.tsx,Manual,implemented untested
+REQ-09-02,09,Employees,Employees incl. internal-only without client,/api/v1/employees,HR,employees,EmployeeController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-10-01,10,Transactions,Additions, Deductions, Joining Fee, Loans, Advances, F&F Exit,/api/v1/employee-transactions,HR/PAY,employee_transactions,EmployeeController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-11-01,11,Attendance,Month-wise records, validate, submit, approve, lock, leave requests,/api/v1/attendance,HR/SUP,attendance_records,AttendanceController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-12-01,12,Payroll,Exact BigDecimal milestone engine (26 div, 24 paid, 25 bill, 2 OT, +500, -1800, +2300),/api/v1/payroll/calculate,PAYROLL,paysheets,PayrollEngineService.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-12-02,12,Payroll,Locked paysheet immutability after contract revision,/api/v1/payroll/{id}/lock,PAYROLL,paysheets,PayrollEngineService.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-12-03,12,Payroll,Safe AST formula evaluator (no eval/SQL, cycle & zero-divisor guard),/api/v1/payroll/formula/preview,PAYROLL,N/A,SafeExpressionEvaluator.java,frontend/src/app/page.tsx,SafeExpressionEvaluatorTest,verified
+REQ-12-04,12,Payroll,Payment batch invariant (file generation never marks PAID),/api/v1/payroll/{id}/payment-batch,FINANCE,payment_batches,PayrollEngineService.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-12-05,12,Payroll,64-column Paysheet schema with separate state/approval/publication/payment,/api/v1/payroll/runs/{id},PAYROLL,paysheets,PayrollEntities.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-13-01,13,Compliance,Effective-dated rule registry + block unverified production filing,/api/v1/compliance/generate-package,COMPLIANCE,compliance_rules,ComplianceController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,needs compliance review
+REQ-13-02,13,Compliance,State statutory forms catalog (MH/Central/DL/KA/TN/GJ/HR),/api/v1/compliance/state-forms,COMPLIANCE,compliance_form_templates,ComplianceController.java,frontend/src/app/page.tsx,Manual,needs compliance review
+REQ-14-01,14,Billing,Independent invoice preview/generate (GST split) + receipts + profitability,/api/v1/invoices/*,FINANCE,invoices,BillingController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-15-01,15,Documents,PDF letter generator (unresolved var check) + PDF splitter + XLSX streaming,/api/v1/documents/*,HR/PAY,document_templates,DocumentController.java,frontend/src/app/page.tsx,WorkPulseIntegrationTest,verified
+REQ-16-01,16,Reports,All 18 mandatory Payroll Report entries catalog,/api/v1/reports/catalog,ALL,N/A,OperationsController.java,frontend/src/app/page.tsx,Manual,implemented untested
+REQ-17-01,17,Procurement,Vendors, Purchase Orders, Inventory Ledger, Extras,/api/v1/vendors,/inventory,/extras,OPS,vendors/inventory_items,OperationsController.java,frontend/src/app/page.tsx,Manual,implemented untested
+REQ-18-01,18,Integrations,14 external connector placeholders (offline-safe UNAVAILABLE),/api/v1/integrations,ADMIN,integration_configs,OperationsController.java,frontend/src/app/page.tsx,Manual,needs credentials
+REQ-18-02,18,AI,Read-only tenant-scoped AI assistant (PII redacted, no math/approvals),/api/v1/ai/query,ALL,N/A,OperationsController.java,frontend/src/app/page.tsx,Manual,implemented untested
+REQ-18-03,18,Mobile,React Native Employee/Supervisor scaffold,mobile/src/App.tsx,EMP/SUP,N/A,N/A,mobile/src/App.tsx,Manual,pending
+REQ-20-01,20,Infra,Docker Compose + CI + Linux/Windows setup scripts,infra/docker-compose.yml,DEVOPS,N/A,N/A,N/A,Manual,implemented untested

@@ -1,0 +1,282 @@
+ALL-IN-ONE DEVELOPMENT PROMPT | HRMS • PAYROLL • MANPOWER • BILLING
+Paste this entire file into your coding agent or attach it as the governing specification.
+
+01  MISSION AND EXECUTION
+Act as the engineering lead and implement this product in the selected repository. Start work now. Audit existing code, instructions, git changes, dependencies, test results, migrations, routes, UI, integrations and working flows. Upgrade in place when a project exists. Scaffold only when empty. Protect user edits and historical records. Use additive migrations, validated backups, rollback plans and synthetic tests. Never reset a database, deploy to production, send real messages, submit filings or execute payments without specific authorization.
+
+Build original configurable branding with no legacy product names. Use the familiar Pages Payroll information hierarchy and modern compact enterprise UI. This file combines observed screens and proposed enhancements. Contract internals, permissions, formulas, Extras and Inventory are design requirements, not claims of exact parity. Do not access a live employer account or copy customer records. Use the full specification even when the reference UI is unavailable.
+
+Support ordinary employers without mandatory client contracts, and manpower, security, construction, housekeeping, hospitals, factories, staffing and contractor agencies with multiple deployments. Target 1–10,000+ employees per organization. Support SaaS, dedicated and on-premise, responsive web, Android and iOS, English, Hindi and Marathi, time zones, currencies, India first and independently validated international country packs.
+
+Save this prompt unchanged under docs/MASTER_REQUIREMENTS.txt. Create a traceability register with one stable ID per screen, column, field, action, rule, report variant and test. Record parent menu, URL, role, input type, validation, dependency, table/column, API, UI file, test, evidence and status. Track pending, implementing, implemented untested, verified, blocked, needs credentials, needs compliance review. Never silently drop a requirement. Start coding after a short audit. Deliver complete vertical workflows. Never substitute a plan, static HTML, mock success, random metrics or empty menu for implementation.
+
+02  ENGINEERING
+Use Java 21, supported Spring Boot, Maven, Spring Security, OIDC, JPA, Bean Validation, PostgreSQL NUMERIC, Flyway, Redis, Spring Batch, scheduled jobs, OpenAPI, Next.js App Router, strict TypeScript, React, Tailwind, shadcn/ui, Lucide, TanStack Query/Table, React Hook Form, Zod, ECharts and React Native. Retain compatible existing equivalents. Use Apache POI streaming, Docx4j, JasperReports, PDFBox, Unicode fonts, ZIP, MinIO/S3 or protected local storage. Docker Compose, Nginx TLS, CI, OpenTelemetry, Grafana, Prometheus. Provide Windows PowerShell setup and Linux deployment. Keep backend, frontend, mobile, infra, tests, docs and scripts organized. Begin with a modular monolith. Each domain owns entities, DTOs, repositories, mappers, validators, services, policy checks, controllers, error codes, migrations and tests.
+
+03  NAVIGATION AND SHARED INTERACTIONS
+Header: configurable company logo, company, all branches, financial year, calendar year, month, organization, client, global search, quick create, alerts, approvals, language, theme, help and avatar. Synchronize scope and display overrides. Invalidate incompatible selections on changes. Preserve filters on return.
+Primary: Dashboard > Customer > Onboarding > Employees > Contracts > Attendance > Invoices > Payroll. Gear contains Purchase, Inventory, Extras. Add Deployment, Shift & Roster, Leave, Compliance, Finance, Documents, Reports, Automation and AI. Profile contains My Profile, Settings, Agency, Attributes, Users, Roles, Approvals, Usage, Integrations, Subscription, Audit, Documentation, Support, Logout. Provide vendor and admin entry points, employee, client and supervisor portals. Footer contains version, terms, privacy, application status and help.
+Use navy navigation, neutral workspace, blue actions, accessible status labels with icons, light/dark, breadcrumb, collapsible side menu, keyboard controls, visible focus, compact/comfortable density, sticky headers, frozen identity columns, tabular currency and responsive layouts. Avoid oversized cards. Design loading, empty, filtered-empty, unauthorized, disconnected, validation and recovery states.
+
+Each applicable listing: scoped search, multi-select, advanced and saved filters, clear, date range, status, branch, client, designation, organization, server pagination, page jump, multi-sort, column resizing/reordering/visibility, totals and selection across pages, bulk actions, import template, Excel/CSV/PDF, print, refresh. Three-dot menu: view, edit draft, duplicate, activate/deactivate, submit, approve, return, reject, archive/restore, documents, download, history. Restrict actions by state and permissions. Forms: required markers, inline errors, unique checks, searchable foreign keys, dependent dropdowns, date pickers, numeric units, toggle, upload, preview, back/next, draft, save, save & new, submit, reset, cancel and unsaved-change warning. Server revalidates everything. Reject stale writes. Every screen must persist and reload.
+
+04  SECURITY AND TENANCY
+Login company code, username/email, password toggle, remember device, reset, OTP/MFA, expiry, device/session revocation, login history, optional IP policy. No shared default password. Separate platform admin, company owner, HR, payroll, finance, branch manager, supervisor, employee, client, vendor and auditor. Scope permissions by tenant, company, branch, client, department, employee, module, screen, field and action including salary, bank, identity, export, approval, lock, reopen, publish and pay. Derive scope from authenticated session. Deny by default. Enforce scoped keys, RLS, protected jobs, reports, caches and files. Test direct cross-tenant identifiers.
+Use supported security libraries, strong password hashing, secure cookies, rotation, CSRF/XSS protection, parameterized SQL, throttling, encryption, secret manager, signed document URLs, malware checks, redaction, retention, incident response and tested encrypted restore. Tamper-evident audit records actor, tenant, timestamp, action, target, reason, request ID, approved masked changes and approval reference. No raw secrets, banking or full identity values in logs. Time-limited audited support access. Require separate maker/checker for sensitive approvals.
+
+05  DASHBOARD
+Drill through every metric to matching filters. Organization and client active/inactive/new/total, no contracts, expiring, pending. Employees active/inactive, joins, exits, notice, vacant deployments, KYC, missing UAN/ESIC/bank/documents. Attendance present/absent/half/WO/leave/OT/missing/approval/completion. Paysheets total/pending/approved/published, gross/net/cost/statutory breakdown, held, paid, unpaid. Invoices total/value/received/outstanding/overdue/due today/recent/unbilled/aging. Compare periods, attrition, utilization, direct margin, profitability, deadlines, subscription warnings and expiring documents. Show scope and last refresh.
+
+06  AGENCY AND ATTRIBUTES
+Agency > Profile: ID, code, legal/trade/short name, type, category, industry, incorporation, registration, website, email, phones, registered address lines, landmark, village, taluka, district, city, state, country, PIN, PAN, TAN, GSTIN, CIN, MSME, PF code/office, ESIC code/subcode, PTRC/PTEC, LWF, licence/validity, FY, currency, timezone, status.
+Images: logo, letterhead, stamp, signature, invoice header/footer, ID and payslip branding, watermark. Signatories: name, designation, mobile, email, documents and validity. Zones: ID, code, name, manager, states, branches and employees count. Branches: code, zone, vertical, manager, contact, address, applicable registrations, bank, client and employee counts. Bank master: holder, bank, branch, confirmed account, IFSC, type, corporate ID, transfer format, default billing/salary flags.
+
+Attributes > Dashboard and individual masters. Each has code, name, short name, scope, description, order, validity, status and history. Allow archive only when references remain valid.
+- Addition and Deduction Types: category, amount/percent/formula, base, one-time/recurring, proration, gross, tax, PF, ESI, billing, payslip, approval, installment limit, priority, refundable, authorized caps.
+- Attendance Types: symbol, value, payable, billable, working, leave debit, color, priority.
+- Approval Processes: module, transaction, scope, amount band, sequential/parallel levels, alternate, final approver, deadline, escalation, rejection reason.
+- Challan Types: department, frequency, due rule, state, evidence, receipt, reminders. Clients Notification: event, recipients, template, frequency, schedule, attachment.
+- Date Periods: code, start/end, attendance/payroll/billing cycle, FY, lock date.
+- Designations: department, employment class, skill, pay grade, duty hours, salary structure, minimum wage category. Classes: skilled, semi-skilled, unskilled, highly skilled, clerical, managerial, technical, supervisory.
+- Duty Hours: start/end, break, half/full thresholds, grace, OT threshold, overnight.
+- Education Types, Employee Document Types (mandatory, front/back, expiry, verification, extensions, size, eligibility), Joining Fee Types (amount, recovery mode, installments, refundable, approval), Termination Questions (category, answer type, order, mandatory).
+- Fixed Earning and Fixed CTC Components as defined below. Industries, Labour Welfare Fund, Pay Grades (range, structure, designation, increment), PT Slabs (state, salary band, category, month, exemption, amount), Tax Rates and Transaction Number Series (module, branch, FY, prefix/suffix, padding, start/current, reset, preview, concurrency-safe generation).
+- Departments, employee categories, leave, holidays, structures, shifts, payment modes, banks, skill and wage categories, client groups, states, districts, countries, currencies, document categories, cost centers, invoice items, service types, GST, TDS, expense, termination and warning types.
+
+07  CUSTOMER
+Organizations > View All, Documents, Document Types, Bulk Upload. List ID, code, name, short name, industry, branch, GST, contact, mobile, email, client/contract/employee counts, status, actions. Add legal name, parent, type, website, registration date, PAN/TAN, GST type, addresses, terms, credit days/limit, invoice cycle/template, PO and evidence requirements.
+Clients > List, Reporting Officers, GST Information, Client Group. Grid ID/code/name/short name, organization, branch, group, site, contact, contract status, deployed, status and actions. Form tabs basic, site address/geofence, contacts, GST, reporting officers, attendance, billing, compliance, documents, portal access and history. Include manager, validity, coordinates/radius, state code, trade name, place of supply, shift, weekly off, holidays, OT, reliever, approval, service charges, invoice day, recipients and attachments.
+Contact Person: organization, client, name, title, department, phones, email, primary flag. Contracts > All, Expiring, Pending Clients. Challans. Client Visit > Forms, Responses, Daily Visit Dashboard: site, officer, date, check in/out, purpose, observations, issues, feedback, corrective action, next visit, attachment, approval. Customer reports.
+
+08  CONTRACTS
+Client Contracts list: ID, number, organization, client, branch, type, starting date, expiry, required/deployed manpower, value, status and actions. Search and filter by status, organization, client, agency branch, expiring between, start, type and designation. Create, duplicate, amend, extend, renew, revise, suspend, close, preview wages/billing, documents and history. Implement these 15 tabs:
+01 Basic: ID, number, title, organization, client, site, branch, type, agreement/tender/work order/PO references, start/end/extension, value, currency, manager, notes, status.
+02 Resources grid: ID/code, designation, department, skill, class, sanctioned, deployed, vacancies, duty hours, working days, basis, gross, CTC, billing rate, service fee, effective dates, status. Add, copy, edit, revise, transfer, deactivate, deployment history. Different rates per role.
+03 Salary: basic, DA, VDA, HRA, medical, conveyance, special, washing, uniform, travel, food, attendance, night shift, incentive, bonus, custom. Each has code, type, base, amount, percentage, formula, min/max, proration, OT/PF/ESI/bonus/gratuity/tax/billing flags, slip visibility, rounding, order and validity. Live totals.
+04 Salary basis: actual calendar, 26/30/31, working days, day/hour/shift/piece/custom, weekly off, holiday, leave, half-day, joining/exit, caps and negative handling.
+05 PF: applicability, establishment, components, ceilings, employee/employer, EPS allocation, EDLI, administration, higher wage, VPF, NCP, exemptions, rounding and notification.
+06 ESIC: code/subcode, eligibility, components, shares, contribution period, salary revision check, overtime and rounding.
+07 PT, LWF, TDS, bonus, gratuity, wage category/zone, exemptions and dated rules.
+08 OT: allowed, base, hourly rate, multiplier, thresholds, caps, holiday/week-off/night shift, approval, separate pay and billing rates.
+09 Attendance: cycle, salary month, shifts, hours, paid off, NFH/FH, leave, reliever, double/additional duty, approvals, lock, device, documents.
+10 Employer cost: gross, employer contributions, EDLI, admin, LWF, provisions, uniform, insurance, training, expenses, monthly and annual CTC.
+11 Independent client billing: components, billable units, fixed/attendance/manpower/day/hour/shift/cost-plus/consolidated/designation/custom rules.
+12 Service charges: amount or percent, gross/CTC/basic+DA/selected base, min/max and validity. Reject cycles.
+13 Financial: tender value, EMD, security deposit, guarantee number/value/expiry, performance guarantee, retention, credit, penalties, terms, submission date.
+14 Files: tender, award, agreement, work and purchase orders, rate approval, wage notification, licence, insurance, guarantee, extension and amendments.
+15 Revision: version, previous/new rate, effective interval, reason, employee and invoice differences, arrears, creator, approver, date and evidence. Preserve historical snapshots. Split mid-month changes by date.
+
+Employee Contracts: employee ID/name, branch, organization, client, parent contract/resource, designation, department, employment type, deployment, start/end, reporting officer, shift, rates, PF/ESIC, WO, leave policy, reason, remarks, status. Renew, transfer, extend, change role/shift/pay, close, history. Prevent unintended overlaps.
+Mini Contracts: ID, parent, client ID/name/short name, purpose, dates, temporary rates, resource, approved headcount, status, filter/reset. Validate against parent dates.
+
+09  ONBOARDING AND EMPLOYEES
+Requisitions, openings, applicants, interviews, selection, offer and appointment letters, verification, approvals, conversion and candidate reports. Applicants grid ID, name, phone, email, enquiry date, DOB, position, source, status, actions. Candidate View All, Letters, Aadhaar KYC, Bank Account Verification, Reports. Filter status, branch, client, designation. Show candidate, contacts, gender, client, approved, actions. Conversion must be idempotent and detect duplicates.
+
+Employee View All grid: selection, ID, code, photo, name, mobile, gender, DOB, DOJ, organization, client, branch, designation, department, UAN, ESI, verification, active contract, active/verified flags, creator and timestamps. Search, Export, Upload, Options, More. More toggles DOJ, Created By and Created At. Options includes gender, UAN, ESIC deduction and number, EPF deduction and number, Aadhaar and PAN present, KYC, bank verification, active contract, contract type, attendance not marked for, bank accounts, joining/exit range and missing documents. Action menu links to profile, letters, ID, contract, deployment, transfer, revision, payroll, leave, attendance, loans, exits, rejoining and history.
+
+Implement 18 profile tabs:
+01 Personal: generated code, salutation, first/middle/last/full and identity names, father, mother, spouse, gender, DOB, computed age, marital status, nationality, blood group, phone, alternate, WhatsApp, email, photo, signature.
+02 Permanent and current addresses with copy checkbox, house/street/landmark/village/taluka/district/city/state/country/PIN and proof.
+03 Employment: branch, organization, client, department, role, category, type, grade, DOJ, deployment, probation, confirmation, manager, supervisor, shift, weekly off, notice, previous code, rejoining and referred by.
+04 Family and nominees: repeatable name, relationship, gender, DOB, dependency, address, mobile, nominee %, photo and evidence. Validate totals.
+05 Emergency contact name, relationship, phones and address.
+06 Multiple bank accounts: bank, branch, holder, account and confirmation, IFSC, type, mode, primary, passbook, cancelled cheque, verification/date and validity. Changes require independent approval.
+07 Aadhaar: permitted masked reference, name, DOB, issue date, address, permitted front/back evidence, verification status and date. Minimize stored data.
+08 PAN: number, name, DOB, document, status and date.
+09 EPF: applicable, UAN, member ID, establishment, account, previous membership, EPF/EPS joining and exit dates, wage rule, VPF, KYC, nomination, Form 11, exemptions.
+10 ESIC: applicable, insurance number, employer/subcode, entry/exit, dispensary, office, family, eligibility, Pehchan card and verification.
+11 PT/LWF: state, slab, exemption, applicability, contribution rule and dates.
+12 Salary: effective date, structure, components, gross, deductions, net, contributions, monthly/annual CTC, mode and increments.
+13 Education: qualification, institute, university, year, percentage, grade, certificate.
+14 Experience: employer, role, dates, salary, duration, reason and letter.
+15 Police verification: application number/date, station, station status, CFC, received, certificate number, issue, expiry, upload and remarks.
+16 Documents: photo, signature, permitted IDs, bank, education, experience, police, medical, appointment, joining, PF/ESI, nomination and custom. Preview, version, verify, approve, expire and track missing.
+17 References: repeat name, relationship, occupation, organization, mobile, email, address.
+18 Timeline: joining, assignment, transfer, promotion, pay, attendance, leave, payment, documents, warnings, termination, rejoin, settlement and audit.
+
+Expose dedicated EPF, ESIC, PT, bank, KYC, verification, face enrollment status, bulk upload, documents, letters, warnings, exits and report screens. Settings > General: temporary credential policy, max backdating, EPF/ESIC due-date guards, deployed designation, mandatory UAN/KYC/bank controls, contribution constraints, duplicate checks, code generation, rejoining. Settings > Form: Basic and Custom fields. Reference configuration showed Employee 16, Family 4, PAN 2, Bank 6, Aadhaar 4, Reference 7 options. Include blood group, UAN, EPF number, primary bank, PAN, Aadhaar, emergency name/mobile/relation, signature, profile picture, ESIC number, gross, net, referred by, references. Allow label, type, required, visibility, read-only, default, min/max, validation, dropdown source, order, role and category. Do not assume unknown required flags.
+
+10  EMPLOYEE TRANSACTIONS AND EXIT
+Joining Fee: ID, employee, fee type, date, amount, installments/paid, deducted, refundable/refunded, balance, status, approval, export installments. Permit only verified lawful deductions.
+Deductions > All, Payments, Bulk Upload, General Purpose, Requests, All Requests, Reports. Quick All/Active/Open/Closed. ID, employee, type, date, state, total, installment, start/end, last deducted, paid, outstanding, priority, authorization, evidence, refund and approval.
+Additions > All, Bulk Upload, Reports. Filter generated in paysheet, unused and pending. Employee, client, type, name, amount, date, period, recurrence, approver, paysheet, status, attachment and remarks.
+Loans and advances: application, requested/approved, interest method, installments, EMI, disbursement, start, outstanding, prepayment, pause, reschedule, closure and ledger. Reimbursement: category, period, receipt, policy cap, approval, payout, settlement. No duplicate recoveries.
+Warnings > Custom Warning Letter. Termination > All, Terminated Employees, Reports, Bulk Upload. Resignation, type, reason, notice, resignation/termination dates, last day, interview, clearance, documents, approval, reactivation date, rejoin previous history. F&F calculates pending wages, OT, arrears, bonus, gratuity, leave, notice, reimbursements, advances, loans, authorized assets, tax and statutory amounts. Show reconciliation, approval and payment reference. Generate settlement, relieving, service, experience and no-dues letters.
+
+11  ATTENDANCE, ROSTER AND LEAVE
+Month Wise: editable spreadsheet, frozen identity columns, legend, keyboard/paste, bulk mark, add employee, Excel upload/download, summaries, validate, save draft, submit, approve/reject, lock, controlled reopen and draft deletion. Scope branch/year/month/client/contract/designation/employee/type. Columns serial, code, name, site, role, DOJ, exit, day 01 through actual end, present, absent, half, WO, CL, SL, EL, paid leave, LOP, NFH, FH, OT, reliever, extra/double duty, payable and billable days, status and actions.
+Date Wise: date, site, shift, employee, in/out, break, total, late, early, OT, type, source, status, remarks and export. Employee Wise: duty, leave, OT, reliever, total clients, paid/billed days, filters, export and reports.
+Additional Duties: type, date, month, employee, role, client, hours, units, rate, amount, reason, approver and upload. Approvals: open/closed, contract/type, client, count, totals, errors, submitter, approver/date and remarks. Work Informations: employee/client/designation, duty, OT, reliever, leave, WO, NFH, FH, additional duty and approval details.
+Date-wise and type-wise uploads, Active Shifts, Client Attendance Documents with month, upload date, version and actions. No active contract must display a resolvable warning.
+Settings: restrict self, kiosk and regular marking to deployments independently, one shift/day, face verification, QR, early/late in and out windows, overnight date assignment, all deployed employees marked before approval, duplicates, missing punches, grace, minimum hours and locking.
+Manual, biometric, mobile, supervisor, kiosk, QR, consented location validation and offline sync. No covert tracking. Provide non-biometric alternatives. Weekly/monthly rosters, rotation, night, swap, reliever, holidays, vacancy, upload and approval. Reject impossible hours, overlapping shifts, out-of-employment dates and duplicate sync. Explain manpower excess.
+Leave: policies, entitlement, opening balance, accrual, request, half-day, dates, evidence, manager, cancellation, adjustment, encashment, carry, lapse, holiday, comp off, attendance and pay impact. Prevent double deduction.
+
+12  PAYROLL
+Dashboard, Regular Payrolls > View All, Run Payroll, Pending, Approvals. Payroll vs Invoice, My Approvals, Paysheets. Payments > All, Paysheets, Payrolls, Bulk Upload. Benefits > View All, Benefit Groups, Client Benefit Groups. Arrears > View All, Arrear Groups. Settings and Reports.
+Run wizard: company, branch, year/month, organization, client, contract, designation, employees, regular/off-cycle/supplementary/arrears/bonus/F&F/reversal, period, payment date. Preflight missing/unapproved attendance, structure, deployment, expired contract, bank/identity, dates, duplicate pay, pending transactions, negative pay, unusual variances and missing rule versions. Each error links to correction. Calculate, preview, compare prior period, resolve exceptions, submit, approve, lock, generate, publish and reconcile. Separate payroll state, approval, publication, payment and reversal. Employees see only their own approved and published slips.
+
+Paysheet grid, independent column IDs in order:
+1. Serial
+2. Employee code
+3. Employee name
+4. Client
+5. Designation
+6. Department
+7. DOJ
+8. UAN
+9. ESIC number
+10. Salary days
+11. Present
+12. Weekly off
+13. Paid leave
+14. Holidays
+15. Absent
+16. LOP
+17. Paid days
+18. OT hours
+19. Fixed basic
+20. Fixed DA
+21. Fixed HRA
+22. Fixed gross
+23. Earned basic
+24. Earned DA
+25. Earned HRA
+26. Earned allowances
+27. OT amount
+28. Incentives
+29. Bonus
+30. Arrears
+31. Other additions
+32. Gross earnings
+33. PF wages
+34. EPS wages
+35. EDLI wages
+36. ESIC wages
+37. Employee PF
+38. VPF
+39. Employee ESIC
+40. PT
+41. LWF
+42. TDS
+43. Advance
+44. EMI
+45. Other deductions
+46. Total deductions
+47. Net salary
+48. Employer EPF allocation
+49. Employer EPS allocation
+50. Employer ESIC
+51. EDLI
+52. Administration charges
+53. Employer LWF
+54. Bonus provision
+55. Gratuity provision
+56. Leave provision
+57. Additional employer cost
+58. Total CTC
+59. Salary hold
+60. Payable
+61. Payment status
+62. Approval status
+63. Remarks
+64. Actions
+Allow dynamic component columns. Provide employee breakdown, recalc individual/all drafts, comparison, hold/release, print, export, bank batch, reversal and audit.
+
+Engine: use BigDecimal and decimal strings at API boundaries. Store currency and scale. Split by effective employment, deployment, salary and compliance rules. Earned component = contractual amount × eligible units / applicable divisor when prorated. OT = approved hours × applicable rate. Gross = applicable earnings once. Net = gross minus employee deductions. Holds affect available payment separately. CTC = gross plus nonduplicated employer costs. Never add EPS twice. Independently compute billable units, service charges and taxes. Reconcile consolidated employee obligations across sites. Validate component caps, zero divisor, effective overlaps, duplicate sources and circular dependencies. Safe expression grammar for arithmetic, references, IF, MIN, MAX, ROUND, CEILING, FLOOR, comparisons. No eval or direct SQL. Preview on synthetic employee, show dependency graph, rule version, approval, input sources, intermediate values and rounding. Freeze all inputs and outputs on finalization. Correct by linked differential or reversal preserving originals. Recalculate arrears month by month and derive billing adjustments separately.
+
+Settings: salary revision during ESIC period, pay dates, locks, approval, negative handling, component and total-only rounding for earnings, deductions, benefits, costs, separate rounding for EPF, ESIC, net and CTC. Support off, nearest, up, down, ceiling, floor and precision with signed tests. Payslip templates, one/page, mobile visibility, branding, PDF protection, masked account, UAN/ESIC display, attendance, leave balance, dynamic earnings, deductions, employer contribution and CTC visibility.
+Benefits: client, employee, period, type, group, eligibility, base, rate, amount, evidence, approval and payment. Include bonus, gratuity, leave, incentives and festival benefits.
+Payments: ID, code, name, client, period, net, held, payable, paid, balance, mode, bank, masked account, IFSC, UTR, date, status and remarks. Configurable bank formats, partial/failed payments, idempotency, maker/checker and bank-confirmed reconciliation. Generating a payment file must never mark salary paid.
+
+13  COMPLIANCE
+Effective-dated country/state/establishment/category rule registry. Before production, verify official notifications, source URL, number, validity, reviewer, calculation tests and current formats. Block unverified statutory output, never assume a particular ceiling or rate from a dashboard notice. EPF/UAN, EPS, EDLI, admin, NCP, wage bases, shares, join/exit, ECR preview/validation/file, register, missing UAN. ESIC eligibility, contribution continuity, wages, employee/employer, register, contribution file and missing insurance. PT and LWF state slabs, categories, exemptions, applicable months, contributions and registers. TDS regime, declarations, investments, proof, previous income, projections, worksheets, adjustments, Form 16 workflow. Minimum wages, bonus, gratuity and leave. Calendar, deadlines, challan and receipt matching, reconciliation. Distinguish generated, submitted, paid, rejected and reconciled.
+State templates keyed by country, jurisdiction, Act, rule, form, establishment, frequency and version. Include central, Maharashtra, Delhi, Gujarat, Karnataka, Tamil Nadu, Telangana, Andhra Pradesh, Haryana, UP and extensibility. Verify forms 1,2,4,10,13–23,29,30,A,B,T including rent allowance, identity, maternity, workmen, employment card, service, muster, wages, OT, slips, deductions, fines, advances and accident. Reference showed 33 Maharashtra choices, only partial names observed. Track missing verified templates rather than inventing names.
+
+14  BILLING AND ACCOUNTING
+Dashboard, Invoices, TDS, Pending Clients, E-Invoices, Pending Invoices, Credit/Debit Notes, Customer Payments, Reports, Preferences (Items, Adjustments, TDS Types), Settings. Header number, date, FY, period, organization, client, contract, branch, GSTIN, addresses, supply place, work order, PO, terms, due date and currency. Lines serial, designation, item, description, HSN/SAC, contracted/actual quantity, days, duty/OT hours, rate, gross, contributions, fees, adjustments, taxable, CGST/SGST/IGST and total. Footer subtotal, discount, fees, other charges, taxable value, tax split, rounding, words, bank, terms and signature. Preview, draft, approve/reject, generate, Excel/PDF, authorized email, IRN, acknowledgement number/date, signed QR, retry, cancel, notes and history.
+Receipt number, client, invoices, amount received, TDS, other deductions, outstanding, date, UTR, bank, remarks and files. Many-to-many allocations with partial receipts. Aging and collections.
+Payroll vs invoice by company/branch/client/contract/role/employee/month/FY: headcount, payable/billable, wages, employer costs, provisions, OT, uniform, insurance, expenses, charge, revenue excluding pass-through taxes, direct margin, allocated overhead, operating profit, margin %, outstanding and collections. Flag unbilled payroll and losses. Handle zero revenue. Chart of accounts, ledgers, cost centers, payables, receivables, journals, vouchers, expenses, bank reconciliation, trial balance, P&L, balance sheet, Tally and Zoho. Balanced entries, unique source, period close and reversals.
+
+15  DOCUMENTS, IMPORTS AND AUTOMATION
+DOCX upload, rich editor, letterhead, header/footer, tables, fonts, spacing, page numbering, conditional sections, stamp, authorized signature and dynamic variables for employee name/code, father, client, organization, role, department, joining/exit, address, authorized statutory references, pay, date and signatory. Validate unresolved variables. Templates: offer, appointment, joining, confirmation, experience, relieving, service, salary, increment, promotion, transfer, warning, show cause, suspension, termination, PF, ESIC, accident, employment, address, settlement, NOC, no dues, ID and custom. Preview, approve, create PDF/DOCX individually, merge, ZIP, progress, retry failed only, history and authorized distribution.
+PDF splitter: combined PDF + Excel, select worksheet/name/code, default five pages per employee, custom fixed or validated variable groups, map preview, page-count and employee-count validation, reject ambiguous mapping. Preserve original pages. Default filename Employee Name.pdf only. For duplicate names require collision resolution, never overwrite. Sanitize paths. ZIP and reconciliation manifest. No automatic sharing.
+Compliance packaging: FY/company/branch/organization/client/month/PF, ESIC, PT, LWF, Salary, Attendance, Bank Payment, Invoice, Labour Compliance, Other. ECR, summaries, registers, contributions, challans, receipts, proof, wage/salary registers and reconciliation. PDF/ZIP/Excel upload, OCR, suggest client, period, amount, challan and reference, confidence review, missing/duplicate/mismatch checks, rename preview, completeness %, per-client ZIP and combined ZIP. Prevent wrong-client documents. Require approval before sharing.
+Import center for every applicable master, employee, deployment, salary, attendance, transaction, vendor, billing, stock and exit list. XLSX/CSV, worksheets, header row, aliases EMP NAME/Full Name/Employee_Name, saved mapping, preserve leading zeros, dates, data preview, duplicate/master validation, row errors downloadable, insert/update selection, dry run, confirm, progress, cancellation, batch retries, safe rollback and history. Protect spreadsheet formulas, paths, oversized archives and file types.
+
+16  REPORT CENTER
+Provide searchable catalog, filter chips, preview, printable layout, XLSX/CSV/PDF/ZIP as applicable, grouping, subtotals, totals, custom columns, saved templates, scheduled authorized delivery, history and export job status. Recheck permissions on download. Filter by year, FY, month/range, vertical, branch, organization, client(s), group, contract, designation, employee, state, subcode, bank, benefit, report type and file format as applicable.
+Payroll > Reports must offer 18 separate entries:
+01 Payslip — standard, general, compliance, combined. Month, branch, clients, employee, designation.
+02 Wage Register — wage, cost, deductions, invoice, designation grouped. Month, vertical, clients, group, designation.
+03 Salary Register — standard/general. Month and client.
+04 EPF Summary — summary, ECR report, EPF register, ECR file, register PDF. Month, vertical, branch, clients, group, employee.
+05 ESI Summary — summary, report and register. Add state and subcode.
+06 Combined Statutory — PF and ESI statement, month, vertical, branch, client, group.
+07 Professional Tax Summary — register PDF, month, vertical, client, group, state, subcode and employee.
+08 Labour Welfare Fund Summary — summary/report, month, state, vertical, client, group, employee.
+09 Consolidated Reports — client/employee, combined/cost, period and organizational filters.
+10 Consolidated Unpaid — client/employee, consolidated/combined/salary formats.
+11 Unpaid Payment — month, vertical, clients and group.
+12 Completed Payment — same filters, confirmed transactions.
+13 Paysheet Benefits — client/employee, range, vertical, client group, type, bonus supporting documents.
+14 Duty Summary — client/employee and consolidated/combined, month range and clients.
+15 Wages and Muster Roll — Form B/T, Excel/PDF, month and client.
+16 Compliance Reports — state, search, multi-selection and download.
+17 Bank Statements — month, agency bank, vertical, clients, group.
+18 Salary Hold — month range, vertical, clients, group and options.
+Additional: variance, CTC, employer cost, arrears, validation failures, negative salary, revisions, settlement. Employee reports, documents, employee-wise, final settlements, custom, new, exited, rejoined, pending KYC, missing bank, UAN, ESI, police, expiry and organizational breakdowns. Attendance, client, employee, muster, work information, unmarked, late, early, OT, missing punch, shift, leave, discrepancies. Customer, contracts, expiry, vacancies, deployments, invoices, notes, GST, receipts, TDS, aging, profitability, vendor organization/branch, purchase orders, bills and stock reports.
+
+17  PURCHASE, INVENTORY AND EXTRAS
+Purchase > Vendor organizations/branches/contacts: code, name, GSTIN, PAN, contacts, address, bank, terms, documents, approvals and Zoho linked/unlinked. Purchase orders > All, Line Items, Approvals, Documents. Bills, My Approvals, Preferences (Service Types, Document Types, Vendor Settings), Reports. PO number/date, vendor, branch, item, quantity, unit, rate, tax, discount, total, delivery, terms, attachments, approval and status.
+Inventory: item code/name/category, brand, size, unit, warehouse, opening, purchased, received, issued, returned, damaged, lost, transferred, adjusted, closing, rate, valuation, minimum, status. Movement ledger, employee/client issue and return, uniforms, safety equipment, assets, low stock, clearance and authorized recoveries.
+Extras: proposed helpdesk, announcements, training, incident reports, performance goals, appraisal, increment proposals and custom utilities. Connect approvals, attachments and reports. No automatic employment decisions.
+
+18  PORTALS, SERVICES AND AI
+Employee web/mobile: own profile, punch, corrections, shifts, roster, leave, published slips, salary history, tax proofs, Form 16, documents, bank change approval, advance, loan, expense, grievance, announcements, ID, resignation and exit. Supervisor: assigned staff, site visits, attendance, roster, relievers, incidents and approvals. Client: scoped deployment, attendance approval, contracts, invoices, payments, compliance packs, permitted registers, feedback and service tickets. Vendor: profile, POs, bills, documents, receipts and outstanding.
+Platform admin: tenant provisioning, trial, plans, limits, entitlements, add-ons, usage, renewals, subscriptions, invoices, payments, tickets, maintenance, announcements, health, queues, backups, integration logs. Keep SaaS invoices separate from client invoices.
+Connectors: SMTP/Resend, SMS, WhatsApp Business, Firebase, Maps, biometric, permitted KYC and bank verification, banking, gateway, GST, accounting, storage, Gemini and OpenAI. Integration settings provider, environment, enabled, credential reference, base URL, test, state, sync, errors, webhook signature, idempotency, retries, limits and spend. Provide .env.example with empty secrets. Core flows work offline from external providers. Unconfigured services show unavailable with setup instructions, never simulated success.
+Notifications: in-app/email/SMS/WhatsApp/push with localized templates, recipient rules, schedules, deduplication, delivery logs, consent/preferences and approval. Events include join, birthdays, anniversary, missing data, expiry, attendance, leave, payroll, slips, payment confirmation, collections, compliance, stock and subscriptions.
+AI: tenant-scoped read-only query tools for missing UAN, pending work, payroll differences, margins, expiry, report summaries, OCR, mapping, draft letters, anomaly alerts and forecasting. Redact sensitive fields, treat files as untrusted, track cost, enforce token caps. Never delegate salary math, decisions, approvals, external communication, termination, unrestricted SQL, filing or payments to AI.
+
+19  DATA MODEL AND API
+Implement normalized tables for each master and transaction above. Include tenant-scoped foreign keys, unique business keys, indexes, validity dates, statuses, creator/updater timestamps, versions, immutable ledgers and audit. Separate user accounts from employees. Explicit relationship chains:
+tenant > companies > branches > client access grants
+organizations > clients > client_contracts > contract_resources > rate_versions
+employees > employment_periods > deployments > employee_contracts
+punches > attendance_records > approved_period_snapshots
+payroll_runs > run_employees > paysheets > components > calculation_traces
+paysheets > publications, holds, payment_allocations and reversals
+approved units > billing_lines > invoices > receipts and allocations
+rule_versions > contributions > filing_batches > challans > reconciliation
+templates > document_versions > generated_files > access_events.
+Add membership, permissions, family, bank, verification, revisions, leave ledger, arrears, EMI, benefits, vendor, stock, accounting, subscription, jobs, outbox, import errors and integration tables. Use optimistic locking and database uniqueness for duplicate runs, repayments and disbursements.
+
+Expose /api/v1 resources for every domain, OpenAPI schemas, pagination, typed errors, authorization, transactions, request IDs and audit. Provide POST payroll/validate, payroll/calculate, payroll/{id}/submit|approve|reject|lock|reverse|publish, GET payroll/{id}/comparison and paysheets/{id}/breakdown. POST attendance/import|validate|submit|approve|lock, invoices/preview|generate, invoices/{id}/approve, documents/generate|bulk-generate|split-pdf, compliance/generate-package. Split pipe alternatives into distinct endpoints. Idempotency keys on financial commands and generation. Async progress, retry, safe cancellation, permission-bound downloads. Stream large imports/exports, virtualize grids, benchmark 10k+ with reproducible dataset, elapsed time, memory, concurrency and correctness.
+
+20  DELIVERY ORDER, TESTS AND CONTINUATION
+Build in dependency order. Each phase includes migrations, backend, UI, permissions, integration, tests, fixes and evidence.
+1 Audit, baseline tests, navigation, auth, isolation.
+2 Agency, master records, approvals.
+3 Customer, organizations, sites.
+4 Contracts, rate versions, salary and billing structures.
+5 Onboarding, employees, verification, transfers.
+6 Attendance, roster, leave, imports.
+7 Payroll, formulas, holds, benefits, loans, arrears.
+8 Statutory rules, reconciliation, templates.
+9 Approvals, publication, payments.
+10 Billing, accounting, profitability.
+11 Reports, Excel, letters, compliance ZIP and PDFs.
+12 Exit, procurement, inventory.
+13 Portals and mobile.
+14 Notifications, integrations and AI.
+15 SaaS, on-premise, CI, monitoring and recovery.
+16 Full audit, accessibility, benchmarks and release readiness.
+
+First working milestone: create company, client, role and an effective contract, add employee, approve attendance, calculate draft, review margin, approve and publish sample slip, preview separate billing and reconcile. Synthetic isolated example: 26 divisor, monthly salary 26000, monthly billing 39000, 24 paid days, 25 billable days, two OT hours at 150 pay and 200 billing, addition 500, authorized test deduction 1800 and extra employer cost 2300. No other components or tax in this fixture. Assert base 24000, OT pay 300, gross 24800, net 23000, cost 27100, billing 37900, direct margin 10800. Assert locked result unchanged after a later revision. Also test normal internal employee without a client.
+
+Run unit, integration, migration, API, tenant isolation, role, Playwright, mobile, accessibility, document, restore and load tests. Cover 28/29/30/31 days, fixed 26, partial joining/exit, transfers, multiple sites, mid-period revisions, backdated arrears, WO, holiday, overlapping attendance, missing punches, half days, double duty, OT, unpaid leave, PF/EPS allocation, ESI continuation, PT/LWF, TDS, bonuses, advances, EMI, negative pay, hold/release, partial/failed payments, reversals, duplicate concurrency, missing configurations, rounding differences and F&F. Check cross-tenant export denial, duplicate names, conflicting bank changes, wrong PDF count, swapped pages and failed job recovery. Assert printed, exported and dashboard totals reconcile. No real credentials or employee data in fixtures.
+
+Deliver source, exact run/build/test commands, README, Windows setup, Compose, sample environment, project audit, architecture, ERD, migrations, API reference, screen inventory, field dictionary, rules and formula catalog, compliance evidence, role matrix, report catalog, integration/key guide, tests, security, deployment, restore, user/admin manuals, limitations, roadmap and changelog. Keep docs/TRACEABILITY.csv and docs/STATUS.md updated with exact next action and blockers after every phase. On continuation, reread both and inspect git diff before resuming earliest unfinished dependency. Avoid restarting completed work.
+
+Final gate: compare every numbered section and individual requirement against real files, routes, test evidence and verified totals. Report what works, failed checks, untested items, external dependencies and exact commands. Never label incomplete integrations or unverified statutory outputs production-ready. Begin the repository audit now and continue directly into implementation.

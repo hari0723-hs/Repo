@@ -1,0 +1,11 @@
+{
+  "name": "workpulse-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React Native Employee & Supervisor mobile portal scaffold sharing /api/v1 backend",
+  "main": "src/App.tsx",
+  "dependencies": {
+    "react": "19.0.0",
+    "react-native": "0.78.0"
+  }
+}

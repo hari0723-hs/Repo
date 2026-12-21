@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --wp-navy: #0f1f3d;
+  --wp-navy-hover: #19315c;
+  --wp-accent: #2563eb;
+  --wp-bg: #f4f6fa;
+  --wp-surface: #ffffff;
+  --wp-border: #e2e8f0;
+  --wp-text: #0f172a;
+  --wp-muted: #64748b;
+}
+
+.dark {
+  --wp-bg: #0b1120;
+  --wp-surface: #111a2e;
+  --wp-border: #23304c;
+  --wp-text: #f1f5f9;
+  --wp-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--wp-bg);
+  color: var(--wp-text);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
